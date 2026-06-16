@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Wenzhuo Huang 
 
-<!--
-**pixel666666/pixel666666** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Student in Japan
 
-Here are some ideas to get you started:
+Interested in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Computer Vision
+* Machine Learning
+* Human Computer Interaction
+* Software Engineering
+
+## Projects
+
+### AI Virtual Mouse
+
+A real-time virtual mouse system built with OpenCV, MediaPipe, and PyAutoGUI.
+
+Features:
+
+* Hand Tracking
+* Cursor Control
+* Pinch Click
+* Cursor Smoothing
+
+### Gesture Control System
+
+Hand gesture recognition using MediaPipe and OpenCV.
+
+## Skills
+
+* Python
+* C
+* Java
+* OpenCV
+* MediaPipe
+* NumPy
+* Git
+
+## Languages
+
+* Chinese (Native)
+* Japanese
+* English
+
+## Currently Learning
+
+* Machine Learning
+* Computer Vision
+* Software Development
